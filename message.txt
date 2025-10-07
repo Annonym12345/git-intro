@@ -1,1 +1,2 @@
-Message depuis la branche main
+Message from main branch
+Message from feature branch
